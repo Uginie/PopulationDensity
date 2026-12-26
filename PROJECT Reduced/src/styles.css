@@ -1,0 +1,37 @@
+/* Basic styles for the map */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+#map {
+    width: 100%;
+    height: 100vh;
+    background: #ddd;
+    /* Fallback background */
+}
+
+/* Leaflet pane fixes to prevent clipping */
+#map .leaflet-pane,
+#map .leaflet-overlay-pane,
+#map .leaflet-shadow-pane {
+    overflow: visible !important;
+}
+
+#map .leaflet-heatmap-layer {
+    overflow: visible !important;
+}
+
+#controls button {
+    background: white;
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#controls button:hover {
+    background: #f0f0f0;
+}
